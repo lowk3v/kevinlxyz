@@ -11,6 +11,8 @@ description: "Software engineer, 5 years of experience in backend and distribute
 - Lead a 4-member team delivering penetration testing and red teaming engagements.
 - Develop AI-agentic automation and offensive security tooling (Google ADK, LiteLLM).
 - Architect rule-based distributed scanning workflows that scale across large enterprise attack surfaces.
+- Lead end-to-end security assessments for clients in AI products, SaaS.
+- Make an AI agent harness plugin for autonomous penetration testing workflow. That resolves over 90% POCs and reduces human effort in API pentest or common web vulnerability like IDOR, business logic, static analysis, race condition, authentication flaws, and etc.
 
 ### Senior Product Security Engineer — Coinhako, Singapore
 *Jul 2024 – Nov 2025 · Ho Chi Minh City*
