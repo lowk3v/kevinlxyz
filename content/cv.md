@@ -1,6 +1,6 @@
 ---
 title: "CV"
-description: "Software engineer, 5 years of experience in backend and distributed systems."
+description: "Offensive security engineer since 2017, with experience across finance, blockchain, and AI. Specializing in penetration testing, application and product security, smart contract auditing, and agentic AI for security."
 ---
 
 ## Experience
